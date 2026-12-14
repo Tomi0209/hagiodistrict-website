@@ -8,6 +8,9 @@
         "components": [
           {
             "/": "/reset-password"
+          },
+          {
+            "/": "/verify-email"
           }
         ]
       }
